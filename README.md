@@ -56,8 +56,8 @@ Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend 
 <!--LANGS:START-->
 | Langage | Part |
 |---|---|
-| Python | █████████ 47.4 % |
-| Java | █████ 24.0 % |
+| Java | █████████ 47.4 % |
+| Python | █████ 24.0 % |
 | JavaScript | ███ 13.1 % |
 | HTML | ██ 7.8 % |
 | Go | █ 2.6 % |
