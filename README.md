@@ -50,11 +50,25 @@ Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Maodo_DIOP-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/pub/maodo-diop/71/a81/a52/)
 
+### Open source public
 
+![Open source public](https://github-readme-stats.vercel.app/api?username=kharmaodo&show_icons=true&hide=stars,commits,issues&hide_rank=true&custom_title=Open%20source%20public)
 
-## 📊 Statistiques
+## 📊 Activité GitHub
 
-![Stats GitHub](https://github-readme-stats.vercel.app/api?username=kharmaodo&show_icons=true&include_all_commits=true&count_private=true&theme=default)
+> Indicateurs agrégés sur l'ensemble de mon activité GitHub, publique et privée.
+
+<!--STATS:START-->
+| Indicateur | Valeur |
+|---|---|
+| Sur GitHub depuis | 2013 |
+| Dépôts personnels (publics + privés, hors forks) | 92 |
+| Contributions (total) | 26 |
+| Contributions (12 derniers mois) | 18 |
+| Dépôts avec commits (12 derniers mois) | 2 |
+| Pull requests ouvertes (total) | 405 |
+| Revues de PR (12 derniers mois) | 1 |
+<!--STATS:END-->
 
 
 ## 💻 Langages de mes projets personnels

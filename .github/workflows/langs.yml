@@ -11,6 +11,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python scripts/langs.py
+      - run: python scripts/stats.py
         env:
           GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
       - run: |
