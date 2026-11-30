@@ -1,10 +1,12 @@
-# Salut, je suis Maodo DIOP 👋
+# Hi, I'm Maodo DIOP 👋
 
-**Tech Lead & Architecte logiciel** · Microservices · Systèmes distribués · DevOps
+🌍 **English** · [Français](README.fr.md)
 
-Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend robustes et scalables, de la décision d'architecture jusqu'à la mise en production. J'aime les systèmes simples à exploiter, bien testés et documentés.
+**Tech Lead & Software Architect** · Microservices · Distributed Systems · DevOps
 
-## 🛠️ Compétences
+I'm a software architect and tech lead. I design and drive scalable, reliable backend platforms, from architecture decisions all the way to production. I like systems that are simple to operate, well tested and well documented.
+
+## 🛠️ Skills
 
 **Backend**
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
@@ -21,68 +23,63 @@ Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend 
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-6BA539?style=flat&logo=openapiinitiative&logoColor=white)
 ![Consul](https://img.shields.io/badge/Consul-F24C53?style=flat&logo=consul&logoColor=white)
 
-**DevOps & infra**
+**DevOps & infrastructure**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-**Données**
+**Data**
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
 ![Flyway](https://img.shields.io/badge/Flyway-CC0200?style=flat&logo=flyway&logoColor=white)
 
-## 🎯 Ce que je fais
+## 🎯 What I do
 
-- 🏗️ Architecture de systèmes distribués et ADR (Architecture Decision Records)
-- ☕ Standards de développement Java / Spring Boot et tests d'architecture (ArchUnit)
-- 🔬 POC de scalabilité et de résilience (clusters, stockage distribué, microservices)
-- 🚀 Conteneurisation et déploiement (Docker, Swarm, Kubernetes)
+- 🏗️ Distributed systems architecture and Architecture Decision Records (ADRs)
+- ☕ Java / Spring Boot development standards and architecture tests (ArchUnit)
+- 🔬 Scalability and resilience proofs of concept (clusters, distributed storage, microservices)
+- 🚀 Containerization and deployment (Docker, Swarm, Kubernetes)
 
 ## 🤝 Open source
 
-- [**DiUS/java-faker** #797](https://github.com/DiUS/java-faker/pull/797) : ajout de la génération de groupes sanguins (système ABO/Rh) avec tests unitaires. Approuvée par un reviewer, en attente de fusion.
+- [**DiUS/java-faker** #797](https://github.com/DiUS/java-faker/pull/797): added blood group generation (ABO/Rh system) with unit tests. Approved by a reviewer, awaiting merge.
 
-## 🌐 Me retrouver
+## 💻 Languages in my personal projects
 
-[![Site](https://img.shields.io/badge/Site-kharmaodo.github.io-blue?style=flat&logo=jekyll&logoColor=white)](https://kharmaodo.github.io/)
+> Breakdown computed from my personal (private) repositories. It does not reflect my professional career, which is detailed on [LinkedIn](https://www.linkedin.com/pub/maodo-diop/71/a81/a52/).
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maodo_DIOP-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/pub/maodo-diop/71/a81/a52/)
+<!--LANGS:START-->
+| Language | Share |
+|---|---|
+| Python | █████████ 47.4% |
+| Java | █████ 24.0% |
+| JavaScript | ███ 13.1% |
+| HTML | ██ 7.8% |
+| Go | █ 2.6% |
+| Cython | ▏ 1.4% |
+| TypeScript | ▏ 1.3% |
+| CSS | ▏ 1.2% |
+<!--LANGS:END-->
 
-### Open source public
+## 📊 GitHub activity
 
-![Open source public](https://github-readme-stats.vercel.app/api?username=kharmaodo&show_icons=true&hide=stars,commits,issues&hide_rank=true&custom_title=Open%20source%20public)
-
-## 📊 Activité GitHub
-
-> Indicateurs agrégés sur l'ensemble de mon activité GitHub, publique et privée.
+> Aggregated metrics across all my GitHub activity, public and private.
 
 <!--STATS:START-->
-| Indicateur | Valeur |
+| Metric | Value |
 |---|---|
-| Sur GitHub depuis | 2013 |
-| Dépôts personnels (publics + privés, hors forks) | 92 |
-| Contributions (total) | 28 |
-| Contributions (12 derniers mois) | 20 |
-| Dépôts avec commits (12 derniers mois) | 2 |
-| Pull requests ouvertes (total) | 405 |
-| Revues de PR (12 derniers mois) | 1 |
+| On GitHub since | 2013 |
+| Personal repositories (public + private, excluding forks) | 92 |
+| Contributions (all time) | 28 |
+| Contributions (last 12 months) | 20 |
+| Repositories with commits (last 12 months) | 2 |
+| Pull requests opened (all time) | 405 |
+| PR reviews (last 12 months) | 1 |
 <!--STATS:END-->
 
+## 🌐 Find me
 
-## 💻 Langages de mes projets personnels
-
-> Répartition calculée sur mes dépôts personnels (privés). Elle ne reflète pas mon parcours professionnel, détaillé sur [LinkedIn](https://www.linkedin.com/pub/maodo-diop/71/a81/a52/).
-<!--LANGS:START-->
-| Langage | Part |
-|---|---|
-| Python | █████████ 47.4 % |
-| Java | █████ 24.0 % |
-| JavaScript | ███ 13.1 % |
-| HTML | ██ 7.8 % |
-| Go | █ 2.6 % |
-| Cython | ▏ 1.4 % |
-| TypeScript | ▏ 1.3 % |
-| CSS | ▏ 1.2 % |
-<!--LANGS:END-->
+[![Website](https://img.shields.io/badge/Website-kharmaodo.github.io-blue?style=flat&logo=jekyll&logoColor=white)](https://kharmaodo.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maodo_DIOP-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/pub/maodo-diop/71/a81/a52/)

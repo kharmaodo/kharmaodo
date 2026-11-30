@@ -49,7 +49,7 @@ def score(c):
             + c["totalPullRequestReviewContributions"]
             + c["restrictedContributionsCount"])
 
-# L'API limite chaque requête à 1 an : on additionne année par année.
+# The API limits each request to 1 year: sum year by year.
 total = 0
 for year in range(created.year, now.year + 1):
     start = max(datetime(year, 1, 1, tzinfo=timezone.utc), created)
@@ -58,28 +58,55 @@ for year in range(created.year, now.year + 1):
 
 last = period(now - timedelta(days=364), now)
 
-def fmt(n):
-    return f"{n:,}".replace(",", " ")
-
-rows = [
-    ("Sur GitHub depuis", str(created.year)),
-    ("Dépôts personnels (publics + privés, hors forks)", fmt(prof["repositories"]["totalCount"])),
-    ("Contributions (total)", fmt(total)),
-    ("Contributions (12 derniers mois)", fmt(score(last))),
-    ("Dépôts avec commits (12 derniers mois)", fmt(last["totalRepositoriesWithContributedCommits"])),
-    ("Pull requests ouvertes (total)", fmt(prof["pullRequests"]["totalCount"])),
-    ("Revues de PR (12 derniers mois)", fmt(last["totalPullRequestReviewContributions"])),
+values = [
+    created.year,
+    prof["repositories"]["totalCount"],
+    total,
+    score(last),
+    last["totalRepositoriesWithContributedCommits"],
+    prof["pullRequests"]["totalCount"],
+    last["totalPullRequestReviewContributions"],
 ]
-block = "\n".join(["| Indicateur | Valeur |", "|---|---|"] + [f"| {k} | {v} |" for k, v in rows])
 
-with open("README.md", encoding="utf-8") as f:
-    content = f.read()
-new, n = re.subn(
-    r"<!--STATS:START-->.*?<!--STATS:END-->",
-    f"<!--STATS:START-->\n{block}\n<!--STATS:END-->",
-    content, flags=re.S,
-)
-if n == 0:
-    raise SystemExit("Marqueurs STATS introuvables dans le README")
-with open("README.md", "w", encoding="utf-8") as f:
-    f.write(new)
+# (file, thousands separator, table header, row labels)
+TARGETS = [
+    ("README.md", ",", ("Metric", "Value"), [
+        "On GitHub since",
+        "Personal repositories (public + private, excluding forks)",
+        "Contributions (all time)",
+        "Contributions (last 12 months)",
+        "Repositories with commits (last 12 months)",
+        "Pull requests opened (all time)",
+        "PR reviews (last 12 months)",
+    ]),
+    ("README.fr.md", " ", ("Indicateur", "Valeur"), [
+        "Sur GitHub depuis",
+        "Dépôts personnels (publics + privés, hors forks)",
+        "Contributions (total)",
+        "Contributions (12 derniers mois)",
+        "Dépôts avec commits (12 derniers mois)",
+        "Pull requests ouvertes (total)",
+        "Revues de PR (12 derniers mois)",
+    ]),
+]
+
+def fmt(i, n, sep):
+    return str(n) if i == 0 else f"{n:,}".replace(",", sep)
+
+for path, sep, (h1, h2), labels in TARGETS:
+    lines = [f"| {h1} | {h2} |", "|---|---|"]
+    for i, (label, value) in enumerate(zip(labels, values)):
+        lines.append(f"| {label} | {fmt(i, value, sep)} |")
+    block = "\n".join(lines)
+
+    with open(path, encoding="utf-8") as f:
+        content = f.read()
+    new, n = re.subn(
+        r"<!--STATS:START-->.*?<!--STATS:END-->",
+        f"<!--STATS:START-->\n{block}\n<!--STATS:END-->",
+        content, flags=re.S,
+    )
+    if n == 0:
+        raise SystemExit(f"STATS markers not found in {path}")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(new)
