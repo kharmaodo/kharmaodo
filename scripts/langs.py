@@ -31,7 +31,7 @@ for r in repos:
 total = sum(totals.values()) or 1
 rows = sorted(totals.items(), key=lambda x: -x[1])[:TOP]
 
-lines = ["| Langage | Part |", "|---|---|"]
+lines = ["| Language | Share |", "|---|---|"]
 for lang, size in rows:
     pct = size * 100 / total
     bar = "█" * round(pct / 5) or "▏"

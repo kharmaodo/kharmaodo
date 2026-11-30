@@ -59,18 +59,18 @@ for year in range(created.year, now.year + 1):
 last = period(now - timedelta(days=364), now)
 
 def fmt(n):
-    return f"{n:,}".replace(",", " ")
+    return f"{n:,}"
 
 rows = [
-    ("Sur GitHub depuis", str(created.year)),
-    ("Dépôts personnels (publics + privés, hors forks)", fmt(prof["repositories"]["totalCount"])),
-    ("Contributions (total)", fmt(total)),
-    ("Contributions (12 derniers mois)", fmt(score(last))),
-    ("Dépôts avec commits (12 derniers mois)", fmt(last["totalRepositoriesWithContributedCommits"])),
-    ("Pull requests ouvertes (total)", fmt(prof["pullRequests"]["totalCount"])),
-    ("Revues de PR (12 derniers mois)", fmt(last["totalPullRequestReviewContributions"])),
+    ("On GitHub since", str(created.year)),
+    ("Personal repositories (public + private, excluding forks)", fmt(prof["repositories"]["totalCount"])),
+    ("Contributions (all time)", fmt(total)),
+    ("Contributions (last 12 months)", fmt(score(last))),
+    ("Repositories with commits (last 12 months)", fmt(last["totalRepositoriesWithContributedCommits"])),
+    ("Pull requests opened (all time)", fmt(prof["pullRequests"]["totalCount"])),
+    ("PR reviews (last 12 months)", fmt(last["totalPullRequestReviewContributions"])),
 ]
-block = "\n".join(["| Indicateur | Valeur |", "|---|---|"] + [f"| {k} | {v} |" for k, v in rows])
+block = "\n".join(["| Metric | Value |", "|---|---|"] + [f"| {k} | {v} |" for k, v in rows])
 
 with open("README.md", encoding="utf-8") as f:
     content = f.read()
