@@ -1,7 +1,7 @@
 name: Update languages
 on:
   schedule:
-    - cron: "0 3 * * 1"      # chaque lundi
+    - cron: "0 3 * * 1"
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,15 +10,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python scripts/langs.py
-      - run: python scripts/stats.py
+      - name: Langages
+        run: python scripts/langs.py
         env:
           GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
-      - run: |
+      - name: Statistiques
+        run: python scripts/stats.py
+        env:
+          GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+      - name: Commit
+        run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update languages"
+            git commit -m "chore: update profile stats"
             git push
           fi
