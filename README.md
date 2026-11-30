@@ -48,6 +48,10 @@ Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend 
 
 [![Site](https://img.shields.io/badge/Site-kharmaodo.github.io-blue?style=flat&logo=jekyll&logoColor=white)](https://kharmaodo.github.io/)
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maodo_DIOP-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/pub/maodo-diop/71/a81/a52/)
+
+
+
 ## 📊 Statistiques
 
 ![Stats GitHub](https://github-readme-stats.vercel.app/api?username=kharmaodo&show_icons=true&include_all_commits=true&count_private=true&theme=default)
