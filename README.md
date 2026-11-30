@@ -63,8 +63,8 @@ Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend 
 |---|---|
 | Sur GitHub depuis | 2013 |
 | Dépôts personnels (publics + privés, hors forks) | 92 |
-| Contributions (total) | 26 |
-| Contributions (12 derniers mois) | 18 |
+| Contributions (total) | 28 |
+| Contributions (12 derniers mois) | 20 |
 | Dépôts avec commits (12 derniers mois) | 2 |
 | Pull requests ouvertes (total) | 405 |
 | Revues de PR (12 derniers mois) | 1 |
@@ -77,8 +77,8 @@ Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend 
 <!--LANGS:START-->
 | Langage | Part |
 |---|---|
-| Java | █████████ 47.4 % |
-| Python | █████ 24.0 % |
+| Python | █████████ 47.4 % |
+| Java | █████ 24.0 % |
 | JavaScript | ███ 13.1 % |
 | HTML | ██ 7.8 % |
 | Go | █ 2.6 % |
