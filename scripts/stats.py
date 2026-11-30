@@ -70,7 +70,7 @@ values = [
 
 # (file, thousands separator, table header, row labels)
 TARGETS = [
-    ("README.md", ",", ("Metric", "Value"), [
+    ("README.en.md", ",", ("Metric", "Value"), [
         "On GitHub since",
         "Personal repositories (public + private, excluding forks)",
         "Contributions (all time)",
