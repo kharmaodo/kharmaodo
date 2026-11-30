@@ -54,4 +54,14 @@ Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend 
 ## 💻 Langages les plus utilisés
 
 <!--LANGS:START-->
+| Langage | Part |
+|---|---|
+| Python | █████████ 47.4 % |
+| Java | █████ 24.0 % |
+| JavaScript | ███ 13.1 % |
+| HTML | ██ 7.8 % |
+| Go | █ 2.6 % |
+| Cython | ▏ 1.4 % |
+| TypeScript | ▏ 1.3 % |
+| CSS | ▏ 1.2 % |
 <!--LANGS:END-->
