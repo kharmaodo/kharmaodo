@@ -1,5 +1,7 @@
 # Hi, I'm Maodo DIOP 👋
 
+🌍 **English** · [Français](README.fr.md)
+
 **Tech Lead & Software Architect** · Microservices · Distributed Systems · DevOps
 
 I'm a software architect and tech lead. I design and drive scalable, reliable backend platforms, from architecture decisions all the way to production. I like systems that are simple to operate, well tested and well documented.
@@ -49,6 +51,16 @@ I'm a software architect and tech lead. I design and drive scalable, reliable ba
 > Breakdown computed from my personal (private) repositories. It does not reflect my professional career, which is detailed on [LinkedIn](https://www.linkedin.com/pub/maodo-diop/71/a81/a52/).
 
 <!--LANGS:START-->
+| Language | Share |
+|---|---|
+| Python | █████████ 47.4% |
+| Java | █████ 24.0% |
+| JavaScript | ███ 13.1% |
+| HTML | ██ 7.8% |
+| Go | █ 2.6% |
+| Cython | ▏ 1.4% |
+| TypeScript | ▏ 1.3% |
+| CSS | ▏ 1.2% |
 <!--LANGS:END-->
 
 ## 📊 GitHub activity
@@ -56,6 +68,15 @@ I'm a software architect and tech lead. I design and drive scalable, reliable ba
 > Aggregated metrics across all my GitHub activity, public and private.
 
 <!--STATS:START-->
+| Metric | Value |
+|---|---|
+| On GitHub since | 2013 |
+| Personal repositories (public + private, excluding forks) | 92 |
+| Contributions (all time) | 28 |
+| Contributions (last 12 months) | 20 |
+| Repositories with commits (last 12 months) | 2 |
+| Pull requests opened (all time) | 405 |
+| PR reviews (last 12 months) | 1 |
 <!--STATS:END-->
 
 ## 🌐 Find me

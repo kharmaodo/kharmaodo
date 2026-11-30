@@ -1,8 +1,14 @@
 import os, re, json, urllib.request
 
 TOKEN = os.environ["GH_TOKEN"]
-EXCLUDE = set()   # ex. {"HTML", "CSS", "Makefile"} pour masquer des langages
+EXCLUDE = set()   # e.g. {"HTML", "CSS", "Makefile"} to hide languages
 TOP = 8
+
+# (file, table header, percent formatter)
+TARGETS = [
+    ("README.md",    ("Language", "Share"), lambda p: f"{p:.1f}%"),
+    ("README.fr.md", ("Langage", "Part"),   lambda p: f"{p:.1f}".replace(".", ",") + " %"),
+]
 
 def api(url):
     req = urllib.request.Request(url, headers={
@@ -31,19 +37,22 @@ for r in repos:
 total = sum(totals.values()) or 1
 rows = sorted(totals.items(), key=lambda x: -x[1])[:TOP]
 
-lines = ["| Language | Share |", "|---|---|"]
-for lang, size in rows:
-    pct = size * 100 / total
-    bar = "█" * round(pct / 5) or "▏"
-    lines.append(f"| {lang} | {bar} {pct:.1f} % |")
-block = "\n".join(lines)
+for path, (h1, h2), fmt_pct in TARGETS:
+    lines = [f"| {h1} | {h2} |", "|---|---|"]
+    for lang, size in rows:
+        pct = size * 100 / total
+        bar = "█" * round(pct / 5) or "▏"
+        lines.append(f"| {lang} | {bar} {fmt_pct(pct)} |")
+    block = "\n".join(lines)
 
-with open("README.md", encoding="utf-8") as f:
-    content = f.read()
-content = re.sub(
-    r"<!--LANGS:START-->.*?<!--LANGS:END-->",
-    f"<!--LANGS:START-->\n{block}\n<!--LANGS:END-->",
-    content, flags=re.S,
-)
-with open("README.md", "w", encoding="utf-8") as f:
-    f.write(content)
+    with open(path, encoding="utf-8") as f:
+        content = f.read()
+    new, n = re.subn(
+        r"<!--LANGS:START-->.*?<!--LANGS:END-->",
+        f"<!--LANGS:START-->\n{block}\n<!--LANGS:END-->",
+        content, flags=re.S,
+    )
+    if n == 0:
+        raise SystemExit(f"LANGS markers not found in {path}")
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(new)
