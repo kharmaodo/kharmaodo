@@ -1,28 +1,40 @@
-name: Update languages
+name: Update profile README
+
 on:
   schedule:
     - cron: "0 3 * * 1"
   workflow_dispatch:
+
 permissions:
   contents: write
+
 jobs:
   update:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+
       - name: Langages
         run: python scripts/langs.py
         env:
           GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+
       - name: Statistiques
         run: python scripts/stats.py
         env:
           GH_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
+
+      - name: Generate bilingual README
+        run: python scripts/generate_readme.py
+
       - name: Commit
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add README.md README.fr.md
+
+          git add README.md README.en.md README.fr.md
+
           if ! git diff --cached --quiet; then
             git commit -m "chore: update profile stats"
             git push

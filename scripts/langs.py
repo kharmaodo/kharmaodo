@@ -6,7 +6,7 @@ TOP = 8
 
 # (file, table header, percent formatter)
 TARGETS = [
-    ("README.md",    ("Language", "Share"), lambda p: f"{p:.1f}%"),
+    ("README.en.md",    ("Language", "Share"), lambda p: f"{p:.1f}%"),
     ("README.fr.md", ("Langage", "Part"),   lambda p: f"{p:.1f}".replace(".", ",") + " %"),
 ]
 
