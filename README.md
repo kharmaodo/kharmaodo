@@ -55,8 +55,11 @@ Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend 
 ## 📊 Statistiques
 
 ![Stats GitHub](https://github-readme-stats.vercel.app/api?username=kharmaodo&show_icons=true&include_all_commits=true&count_private=true&theme=default)
-## 💻 Langages les plus utilisés
 
+
+## 💻 Langages de mes projets personnels
+
+> Répartition calculée sur mes dépôts personnels (privés). Elle ne reflète pas mon parcours professionnel, détaillé sur [LinkedIn](https://www.linkedin.com/pub/maodo-diop/71/a81/a52/).
 <!--LANGS:START-->
 | Langage | Part |
 |---|---|
