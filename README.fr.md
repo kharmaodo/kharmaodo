@@ -71,11 +71,11 @@ Architecte logiciel et Tech Lead, je conçois et pilote des plateformes backend 
 | Indicateur | Valeur |
 |---|---|
 | Sur GitHub depuis | 2013 |
-| Dépôts personnels (publics + privés, hors forks) | 92 |
-| Contributions (total) | 28 |
-| Contributions (12 derniers mois) | 20 |
-| Dépôts avec commits (12 derniers mois) | 2 |
-| Pull requests ouvertes (total) | 405 |
+| Dépôts personnels (publics + privés, hors forks) | 93 |
+| Contributions (total) | 37 |
+| Contributions (12 derniers mois) | 29 |
+| Dépôts avec commits (12 derniers mois) | 3 |
+| Pull requests ouvertes (total) | 408 |
 | Revues de PR (12 derniers mois) | 1 |
 <!--STATS:END-->
 

@@ -71,11 +71,11 @@ I'm a software architect and tech lead. I design and drive scalable, reliable ba
 | Metric | Value |
 |---|---|
 | On GitHub since | 2013 |
-| Personal repositories (public + private, excluding forks) | 92 |
-| Contributions (all time) | 28 |
-| Contributions (last 12 months) | 20 |
-| Repositories with commits (last 12 months) | 2 |
-| Pull requests opened (all time) | 405 |
+| Personal repositories (public + private, excluding forks) | 93 |
+| Contributions (all time) | 37 |
+| Contributions (last 12 months) | 29 |
+| Repositories with commits (last 12 months) | 3 |
+| Pull requests opened (all time) | 408 |
 | PR reviews (last 12 months) | 1 |
 <!--STATS:END-->
 
