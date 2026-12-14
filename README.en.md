@@ -53,14 +53,14 @@ I'm a software architect and tech lead. I design and drive scalable, reliable ba
 <!--LANGS:START-->
 | Language | Share |
 |---|---|
-| Python | █████████ 47.4% |
-| Java | █████ 24.0% |
-| JavaScript | ███ 13.1% |
-| HTML | ██ 7.8% |
+| Python | █████████ 47.2% |
+| Java | █████ 23.9% |
+| JavaScript | ███ 13.3% |
+| HTML | ██ 8.0% |
 | Go | █ 2.6% |
 | Cython | ▏ 1.4% |
 | TypeScript | ▏ 1.3% |
-| CSS | ▏ 1.2% |
+| CSS | ▏ 1.1% |
 <!--LANGS:END-->
 
 ## 📊 GitHub activity
@@ -71,8 +71,8 @@ I'm a software architect and tech lead. I design and drive scalable, reliable ba
 | Metric | Value |
 |---|---|
 | On GitHub since | 2013 |
-| Personal repositories (public + private, excluding forks) | 93 |
-| Contributions (all time) | 37 |
+| Personal repositories (public + private, excluding forks) | 94 |
+| Contributions (all time) | 45 |
 | Contributions (last 12 months) | 29 |
 | Repositories with commits (last 12 months) | 3 |
 | Pull requests opened (all time) | 408 |
